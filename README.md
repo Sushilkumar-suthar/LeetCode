@@ -389,6 +389,7 @@
 | [0196-delete-duplicate-emails](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0196-delete-duplicate-emails) |
 | [0197-rising-temperature](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0197-rising-temperature) |
 | [0511-game-play-analysis-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0511-game-play-analysis-i) |
+| [0584-find-customer-referee](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0584-find-customer-referee) |
 | [0620-not-boring-movies](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0620-not-boring-movies) |
 | [0627-swap-sex-of-employees](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1068-product-sales-analysis-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1068-product-sales-analysis-i) |
