@@ -87,6 +87,7 @@
 | [0678-valid-parenthesis-string](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0678-valid-parenthesis-string) |
 | [0824-goat-latin](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0824-goat-latin) |
 | [0844-backspace-string-compare](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0844-backspace-string-compare) |
+| [0848-shifting-letters](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0848-shifting-letters) |
 | [0856-score-of-parentheses](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 | [1021-remove-outermost-parentheses](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1021-remove-outermost-parentheses) |
@@ -200,6 +201,7 @@
 | [0724-find-pivot-index](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0724-find-pivot-index) |
 | [0812-largest-triangle-area](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0812-largest-triangle-area) |
 | [0832-flipping-an-image](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0832-flipping-an-image) |
+| [0848-shifting-letters](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0848-shifting-letters) |
 | [0860-lemonade-change](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0860-lemonade-change) |
 | [0914-x-of-a-kind-in-a-deck-of-cards](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0914-x-of-a-kind-in-a-deck-of-cards) |
 | [0989-add-to-array-form-of-integer](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0989-add-to-array-form-of-integer) |
@@ -376,6 +378,7 @@
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0303-range-sum-query-immutable) |
 | [0724-find-pivot-index](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0724-find-pivot-index) |
+| [0848-shifting-letters](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0848-shifting-letters) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3903-smallest-stable-index-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/3903-smallest-stable-index-i) |
