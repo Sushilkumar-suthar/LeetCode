@@ -413,6 +413,7 @@
 | [0627-swap-sex-of-employees](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0627-swap-sex-of-employees) |
 | [1050-actors-and-directors-who-cooperated-at-least-three-times](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1050-actors-and-directors-who-cooperated-at-least-three-times) |
 | [1068-product-sales-analysis-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1068-product-sales-analysis-i) |
+| [1070-product-sales-analysis-iii](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1070-product-sales-analysis-iii) |
 | [1075-project-employees-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1075-project-employees-i) |
 | [1141-user-activity-for-the-past-30-days-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1141-user-activity-for-the-past-30-days-i) |
 | [1148-article-views-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1148-article-views-i) |
