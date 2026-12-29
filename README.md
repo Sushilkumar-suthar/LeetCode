@@ -425,6 +425,7 @@
 | [1148-article-views-i](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1148-article-views-i) |
 | [1211-queries-quality-and-percentage](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1211-queries-quality-and-percentage) |
 | [1527-patients-with-a-condition](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1527-patients-with-a-condition) |
+| [3436-find-valid-emails](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/3436-find-valid-emails) |
 ## Tree
 |  |
 | ------- |
