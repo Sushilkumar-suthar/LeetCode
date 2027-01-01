@@ -348,6 +348,7 @@
 | [0035-search-insert-position](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0069-sqrtx) |
 | [0268-missing-number](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0287-find-the-duplicate-number) |
 | [0441-arranging-coins](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0441-arranging-coins) |
 | [0704-binary-search](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0704-binary-search) |
@@ -699,4 +700,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Sushilkumar-suthar/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
